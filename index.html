@@ -5159,7 +5159,7 @@ function onMapPick(id,metric){
 function mountMap(){
   const st=$('#stage');document.body.classList.toggle('onmap',!!st);if(!st){cosmos?.stop();stopPlay();return}
   if(!mapTried){mapTried=true;try{cosmos=Cosmos.create({onPick:onMapPick,still:matchMedia('(prefers-reduced-motion:reduce)').matches})}catch(e){cosmos=null}}
-  if(!cosmos){st.closest('.hero').classList.add('nogl');drawPanel();return}
+  if(!cosmos){st.closest('.hero').classList.add('nogl');const w=$('#saysub');if(w&&w.textContent.startsWith('Click a planet'))w.textContent='The 3D map needs graphics acceleration, which is off in this browser. Everything else works.';drawPanel();return}
   if(cosmos.el.parentNode!==st)st.append(cosmos.el);
   cosmos.set(sceneData());const c=route.startsWith('/company/')?co(route.slice(9)):null;
   if(c)cosmos.view('company',c.id,null);else{drawPanel();cosmos.view('group',ui.focus,null)}
