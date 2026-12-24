@@ -41,7 +41,7 @@ input::placeholder,textarea::placeholder{color:var(--ink2);opacity:.75}
 input[type=checkbox],input[type=radio]{accent-color:var(--accent);width:17px;height:17px;margin:0;flex:none}
 textarea{resize:vertical;line-height:1.55}
 /* shell */
-.bar1{display:flex;align-items:center;gap:0 32px;height:52px;padding:0 28px;border-bottom:1px solid var(--line);background:var(--pane)}
+.bar1{display:flex;align-items:center;gap:0 32px;height:52px;padding:0 max(28px,calc((100% - 1720px)/2 + 28px));border-bottom:1px solid var(--line);background:var(--pane)}
 .brand{font-size:15px;font-weight:600;color:var(--ink);text-decoration:none;margin-right:12px;white-space:nowrap}
 .bar1 nav{display:flex;gap:24px;height:100%;margin-right:auto}
 .bar1 nav a{display:flex;align-items:center;color:var(--ink2);text-decoration:none;border-bottom:2px solid transparent;border-top:2px solid transparent;white-space:nowrap}
